@@ -1,0 +1,175 @@
+/* Container for form */
+.guest-login-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px 20px;
+  background: linear-gradient(to bottom right, #d1fae5, #99f6e4);
+}
+
+/* Container for success screen */
+.guest-login-container.success-screen {
+  align-items: center; /* vertical center */
+}
+
+/* Box for form */
+.user-login-box {
+  width: 100%;
+  max-width: 500px;
+}
+
+/* Back button */
+.back-btn {
+  background: none;
+  border: none;
+  color: #374151;
+  font-weight: 500;
+  margin-bottom: 20px;
+  cursor: pointer;
+}
+.back-btn:hover {
+  color: #111827;
+}
+
+/* Card styling */
+.login-card {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  padding: 30px;
+}
+
+.login-card h1 {
+  font-size: 28px;
+  color: #111827;
+  margin-bottom: 8px;
+}
+
+.login-card p {
+  color: #6b7280;
+  margin-bottom: 20px;
+}
+
+/* Form group */
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 18px;
+}
+
+.form-group label {
+  font-weight: 600;
+  color: #374151;
+  margin-bottom: 6px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  padding: 10px 12px;
+  font-size: 15px;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: #059669;
+  outline: none;
+  box-shadow: 0 0 0 2px #a7f3d0;
+}
+
+/* Submit button */
+.submit-btn {
+  background: #059669;
+  color: white;
+  font-weight: 600;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+.submit-btn:hover {
+  background: #047857;
+}
+.submit-btn:disabled {
+  background: #9ca3af;
+  cursor: not-allowed;
+}
+
+/* Error box */
+.error-box {
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  color: #b91c1c;
+  padding: 10px 14px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  font-weight: 500;
+}
+
+/* Stars */
+.stars {
+  display: flex;
+  gap: 8px;
+}
+.star {
+  font-size: 28px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+/* Rating info */
+.rating-info {
+  font-size: 14px;
+  color: #6b7280;
+  margin-bottom: 10px;
+}
+
+/* Success icon */
+.success-icon {
+  width: 80px;
+  height: 80px;
+  background: #dcfce7;
+  color: #16a34a;
+  border-radius: 50%;
+  font-size: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 20px;
+  text-align: center;
+}
+
+/* Sentiment tags */
+.sentiment-tag {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 8px 16px;
+  border-radius: 20px;
+  color: white;
+  font-weight: 600;
+}
+.sentiment-tag.positive { background: #16a34a; }
+.sentiment-tag.negative { background: #dc2626; }
+.sentiment-tag.neutral { background: #6b7280; }
+
+/* Redirect text */
+.redirect {
+  margin-top: 12px;
+  color: #6b7280;
+  font-size: 14px;
+}
+
+/* Success card styling */
+.login-card.success-card {
+  max-width: 400px;
+  width: 100%;
+  padding: 40px 30px;
+  text-align: center;
+}
